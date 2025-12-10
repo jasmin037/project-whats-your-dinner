@@ -1,0 +1,141 @@
+.icons {
+  transition: color 0.3s ease;
+}
+
+.icons:hover {
+  color: #ff6a00 !important;
+}
+.recipe-box {
+  width: 400px;
+  margin: 20px auto;
+  text-align: center;
+  font-family: Arial;
+}
+
+.meal-img {
+  border-radius: 20px;
+}
+
+/* Rating Box */
+.rating-badge {
+  top: 20px;
+  left: 20px;
+  padding: 8px 15px;
+  border-radius: 25px;
+  gap: 6px;
+  font-size: 17px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  font-weight: 600;
+}
+
+.rating-badge .reviews {
+  color: gray;
+  font-size: 14px;
+}
+.info-box {
+  width: 50%;
+  margin: -40px auto 20px;
+  background: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 20px 10px;
+  border-radius: 20px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+  position: absolute;
+left: 20%;
+top: 85%;
+
+ 
+}
+
+.info-item {
+  text-align: center;
+}
+
+.icon {
+  font-size: 28px;
+  margin-bottom: 6px;
+  transition: 0.3s;
+}
+
+.icon.prep {
+  color: #ff8a00;
+}
+.icon.cook {
+  color: #ff3d2e;
+}
+.icon.serve {
+  color: #3a6dff;
+}
+
+.title {
+  font-size: 15px;
+  color: #555;
+  margin: 0;
+}
+
+.value {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 3px 0;
+}
+   .tip-box {
+            background: #FFFAE9;
+            border-radius: 20px;
+            padding: 20px;
+            position: relative;
+        }
+
+        .tip-box::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 12px;
+            background: #FFC107;
+            border-radius: 20px 0 0 20px;
+        }
+
+        .icon-check {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: #FFC107;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 18px;
+        }
+        #tryBtn {
+  transition: all 0.3s ease;
+}
+
+#tryBtn:hover {
+     transform: scale(1.1);
+
+}
+.nav-tabs .nav-link {
+  border: none; 
+  color: #555;
+  font-weight: 600;
+  padding: 10px 0;
+  position: relative;
+  margin-inline: 20px;
+}
+
+.nav-tabs .nav-link.active {
+  color: #ff6600; 
+}
+
+.nav-tabs .nav-link.active::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: #ff6600;
+  border-radius: 2px 2px 0 0;
+}
